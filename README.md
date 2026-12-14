@@ -68,7 +68,15 @@ cargo run -p pack-tool --release -- \
 ├── Cargo.toml      # Crate manifest (wasm component target)
 ├── grants.json     # Declared mod permissions
 └── src/
-    └── lib.rs      # All modules, panel UI, config persistence, and frame logic
+    ├── lib.rs      # Crate root and module map
+    ├── config.rs   # Persisted settings, defaults, normalization
+    ├── input.rs    # Player binding chords and action resolution
+    ├── state.rs    # Per-instance mod state
+    ├── frame.rs    # Per-frame driver: input, panel events, updates
+    ├── gameplay.rs # Combat, movement and crosshair ray helpers
+    ├── visuals.rs  # World drawing: ESP, x-ray, chest/trail scans
+    ├── panel.rs    # Settings panel document, controls, toasts, cache
+    └── tests.rs    # Panel document validation and fixtures
 ```
 
 Settings are persisted through the mod's own storage and restored on load.
