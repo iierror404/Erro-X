@@ -1,3 +1,5 @@
+<img width="1919" height="1024" alt="image" src="https://github.com/user-attachments/assets/9e84e9c9-37d7-4821-a761-b302588f89f8" />
+
 # Erro X
 
 A utility mod for **Cinnabar** — combat assistance, visual overlays, and movement helpers in one package.
