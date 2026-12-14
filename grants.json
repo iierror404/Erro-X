@@ -1,0 +1,15 @@
+{
+  "controls": true,
+  "hud": true,
+  "interaction": true,
+  "item_use": true,
+  "settings": true,
+  "players": true,
+  "player_state": true,
+  "world_draw": true,
+  "render_through_walls": true,
+  "terrain": true,
+  "movement": true,
+  "camera": true,
+  "render": true
+}
