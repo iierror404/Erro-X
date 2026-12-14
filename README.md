@@ -19,7 +19,6 @@ A utility mod for **Cinnabar** — combat assistance, visual overlays, and movem
 - **Chest Finder** — highlights nearby chests and containers
 - **Drop ESP** — marks nearby item drops
 - **Trail ESP** — draws trails behind players
-- **Trajectory ESP** — shows projectile paths
 
 ### Movement & Misc
 - **AutoSneak** — automatically sneaks at block edges
