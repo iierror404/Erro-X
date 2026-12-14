@@ -83,6 +83,3 @@ cargo run -p pack-tool --release -- \
 
 Settings are persisted through the mod's own storage and restored on load.
 
-## License
-
-All rights reserved.
