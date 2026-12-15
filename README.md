@@ -21,7 +21,6 @@ A utility mod for **Cinnabar** — combat assistance, visual overlays, and movem
 - **Trail ESP** — draws trails behind players
 
 ### Movement & Misc
-- **AutoSneak** — automatically sneaks at block edges
 - **AntiAFK** — prevents idle kicks
 
 ### Panel & Exclude List
